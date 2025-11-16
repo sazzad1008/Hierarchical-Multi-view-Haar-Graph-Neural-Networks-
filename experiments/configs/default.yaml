@@ -1,0 +1,32 @@
+# Default configuration for HMV-Haar-GNN
+
+# Model architecture
+model:
+  num_views: 3
+  input_dim: 128
+  hidden_dims: [256, 128, 64]
+  output_dim: 10
+  num_levels: 3
+  dropout: 0.5
+
+# Training parameters
+training:
+  learning_rate: 0.01
+  weight_decay: 0.0005
+  num_epochs: 200
+  early_stopping_patience: 20
+  use_cuda: true
+
+# Dataset parameters
+dataset:
+  name: "example_dataset"
+  train_ratio: 0.6
+  val_ratio: 0.2
+  test_ratio: 0.2
+
+# Logging and checkpointing
+logging:
+  log_interval: 10
+  save_model: true
+  checkpoint_dir: "checkpoints"
+  results_dir: "results"
